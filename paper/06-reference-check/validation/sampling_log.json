@@ -1,0 +1,14 @@
+{
+ "seed": 20261208,
+ "drawn_utc": "2026-12-08T18:25:35Z",
+ "frame_count_reported": 36140,
+ "frame_ids_collected": 36140,
+ "a_n": 400,
+ "a_passed_over_no_doi": 11,
+ "b_n": 400,
+ "b_random_pmids_drawn": 2400,
+ "b_unfilled": {},
+ "c_n": 1200,
+ "c_calls": 35,
+ "c_citing_works_seen": 3499
+}
