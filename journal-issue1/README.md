@@ -5,7 +5,7 @@ Nothing here is peer reviewed or accepted. All drafting and review so far was by
 "[OWNER TO CONFIRM]" marks facts only the owner can supply. Cochrane study-level data are never included.
 
 ## 06-reference-check
-- **Status:** REVISED, not gate-passed
-- **Done:** Software note.
-- **Open:** Trailing-slash DOI fault in released 1.0.0.0; real submission sample; user testing.
+- **Status:** REVISED 12 Dec after AI editorial/integrity panel (minor revision; one blocking point, fixed); not re-reviewed
+- **Done:** Software note. Related tools and one study added; the AI role is now stated in Methods. The trailing-slash fault is corrected in the repository but not released.
+- **Open:** Release or tag the fix; archive the validation folder and release with DOIs; user testing; owner facts, including handling editor.
 

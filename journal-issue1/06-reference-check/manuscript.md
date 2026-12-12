@@ -12,13 +12,13 @@
 
 ## Abstract
 
-**Background:** Retracted papers continue to be cited. Crossref publishes retraction and other update notices, including Retraction Watch data. We describe a plugin for Open Journal Systems (OJS) that looks these up for the works in a submission's saved reference list.
+**Background:** Research papers that have been withdrawn as unreliable (retracted) continue to be cited. Crossref, which registers identifiers for scholarly works, publishes retraction and correction notices. We describe a free plugin for the journal software Open Journal Systems (OJS) that looks up these notices for the works cited in a submitted article.
 
 **Implementation:** Reference Check is a GPL-3.0 plugin for OJS 3.5.0-4 and later. On request it reads the DOIs written in the references, asks Crossref for update notices and asks doi.org about DOIs that Crossref does not return. Each reference receives one of ten statuses. A failed lookup is never reported as a clean result. The plugin gives warnings only and stores nothing.
 
-**Evaluation:** The released code (version 1.0.0.0) was run outside OJS on new random samples on 8 December 2026. Of 400 papers that PubMed types as retracted and that have a DOI, 380 (95.0%; 95% confidence interval 92.4 to 96.7) were shown as retracted and 16 (4.0%) as having no notice; on later inspection at least six of the 16 were themselves notices. None of 400 other PubMed articles, matched by publication year, was shown as retracted (upper 95% limit 1.0%). In 1,200 deposited reference strings that contained their DOI, the DOI was read exactly in 1,182 (98.5%). Lists of 500 DOIs did not finish within the 45-second limit; between 27 and 146 references were reported as not checked. Shorter lists were not timed.
+**Evaluation:** We ran the released code (version 1.0.0.0) outside OJS on random samples on 8 December 2026. Of 400 papers that PubMed lists as retracted and that have a Digital Object Identifier (DOI), 380 (95.0%; 95% confidence interval 92.4 to 96.7) were shown as retracted and 16 (4.0%) as having no notice; at least six of the 16 were themselves notices. None of 400 other PubMed articles, matched by publication year, was shown as retracted (upper 95% limit 1.0%). The DOI was read exactly in 1,182 of 1,200 reference strings that contained it (98.5%). Checking 500 DOIs at once exceeded the 45-second limit, leaving 27 to 146 references unchecked.
 
-**Conclusions:** In a PubMed sample, the plugin flagged most papers typed as retracted that had a DOI, using information that Crossref holds. It does not check references without a DOI, and "no notice found" does not show that a work is sound. Its effect on editorial decisions has not been studied.
+**Conclusions:** The plugin flagged 95% of a sample of retracted papers that had a DOI. It does not check references without a DOI, "no notice found" does not show that a work is sound, and its effect on editorial decisions has not been studied.
 
 **Keywords (MeSH):** Retraction of Publication as Topic; Periodicals as Topic; Editorial Policies; Scientific Misconduct; Software; Publishing
 
@@ -30,9 +30,9 @@
 
 Retraction does not end citation. In an analysis of biomedical citation contexts, only 722 of 13,252 post-retraction citations (5.4%) acknowledged the retraction [1]. A study of articles retracted in 2014 found that most later citations to the often-cited ones were positive [2], and a single falsified trial report was still being cited uncritically eleven years after its retraction [3].
 
-Crossref metadata can record corrections, retractions and other updates [4]. In 2023 Crossref acquired the Retraction Watch database and made it openly available alongside the notices that publishers register themselves [5]. Databases differ in which retracted works they record [6], so any single source will miss some.
+Crossref metadata can record corrections, retractions and other updates [4]. In 2023 Crossref acquired the Retraction Watch database and made it openly available alongside the notices that publishers register themselves [5]. Databases differ in which retracted works they record [6], so any single source will miss some. A study of 441 retracted public health papers found that fewer than half of 2,841 database records indicated the retraction [7].
 
-Open Journal Systems is open-source software for managing and publishing scholarly journals [7]. On 8 December 2026 the PKP Plugin Gallery listed a GetFTR integration whose description says that it flags retracted or updated content (https://github.com/pkp/plugin-gallery/blob/main/plugins.xml); it adds buttons for access to full text and requires an integrator identifier. Reference Check has a narrower purpose: a report for editors, before publication, on the works a submission cites.
+Open Journal Systems is open-source software for managing and publishing scholarly journals [8]. On 8 December 2026 the PKP Plugin Gallery listed a GetFTR integration whose description says that it flags retracted or updated content (https://github.com/pkp/plugin-gallery/blob/main/plugins.xml); it adds buttons for access to full text and requires an integrator identifier. Checking reference lists for retractions is not new: the reference-editing service Edifix matches references against the Retraction Watch database [9], and the R package "retraction" scans manuscripts and bibliographies [10]. Reference Check provides this inside OJS: a report for editors, before publication, on the works a submission cites.
 
 ## 2. Implementation
 
@@ -71,18 +71,24 @@ A request that errors, times out or returns an unexpected body produces "Could n
 
 ### 3.1 Software tests
 
-On 8 December 2026 the repository's 111 unit-test cases (153 assertions) and 8 interface-logic tests passed on a Windows computer with PHP 8.3.37, as did a five-case test against the live Crossref and doi.org services and a compatibility check against the code of OJS 3.5.0-6. The latter does not run a journal. The browser-test suite inside running OJS installations was not repeated for this article; the released package was installed once in a local OJS 3.5.0-6 with PKP's test journal to make Figure 2. The project's continuous-integration record for the released commit (26 November 2026) shows all 13 jobs passing. These installed the package in OJS 3.5.0-4, 3.5.0-5 and 3.5.0-6 with PHP 8.2 to 8.4 and with MariaDB, MySQL or PostgreSQL (not every combination), using PKP's test journal. They covered access rules, hostile reference text, loss of the outside services, an automated accessibility scan, and the panel in Firefox and WebKit; one job confirmed that the unsupported release 3.5.0-3 is left unaffected.
+On 8 December 2026 the repository's 111 unit-test cases (153 assertions) and 8 interface-logic tests passed on a Windows computer with PHP 8.3.37, as did a five-case test against the live Crossref and doi.org services and a compatibility check against the code of OJS 3.5.0-6. The latter does not run a journal. The browser-test suite inside running OJS installations was not repeated for this article. The released package was also installed in a local OJS 3.5.0-6 with PKP's test journal (Figure 2). The project's continuous-integration record for the released commit (26 November 2026) shows all 13 jobs passing. These installed the package in OJS 3.5.0-4, 3.5.0-5 and 3.5.0-6 with PHP 8.2 to 8.4 and with MariaDB, MySQL or PostgreSQL (not every combination), using PKP's test journal. They covered access rules, hostile reference text, loss of the outside services, an automated accessibility scan, and the panel in Firefox and WebKit; one job confirmed that the unsupported release 3.5.0-3 is left unaffected.
 
 ### 3.2 Detection and extraction: methods
 
-The rules below were written down on the day of the measurement, before the samples were drawn and run (validation/PROTOCOL.md; not registered externally). Reporting of the detection samples is guided by the Standards for Reporting Diagnostic Accuracy Studies (STARD 2015) [8] as far as they apply to a software lookup; the filled checklist is in the Appendix. The three plugin classes that extract, look up and report were run from the command line, not inside OJS.
+The rules below were written down on the day of the measurement, before the samples were drawn and run (Supplementary File 1; not registered). Reporting of the detection samples is guided by the Standards for Reporting Diagnostic Accuracy Studies (STARD 2015) [11] as far as they apply to a software lookup; the filled checklist is in the Appendix. The three plugin classes that extract, look up and report were run from the command line, not inside OJS.
 
 - **Retracted papers.** From all 36,140 PubMed records typed "Retracted Publication", records were taken in random order until 400 had a DOI (11 without a DOI were passed over).
 - **Other articles.** Random PubMed identifiers were drawn, keeping journal articles with a DOI that were not typed as retracted publications or retraction notices, until each publication year held as many as in the first sample (400 in total).
 - **Reference strings.** From random Crossref works with deposited references, we kept reference strings that literally contain their deposited DOI, at most five per citing work (1,200 strings).
 - **Speed.** One list of 500 different DOIs from the three samples was checked three times with the plugin's 45-second budget.
 
-Intervals are 95% Wilson intervals. The sample size of 400 per PubMed group was chosen to match the earlier measurement; no formal calculation was made. Software: PHP 8.3.37 ran the plugin classes, Python 3.13.13 drew the samples, matplotlib 3.10.9 drew Figure 1 and Node.js 24.16.0 ran the interface-logic tests.
+Intervals are 95% Wilson intervals. We took 400 records per PubMed group, without a formal sample size calculation; this gives a 95% confidence interval of about plus or minus 2 percentage points around 95%. Software: PHP 8.3.37 ran the plugin classes, Python 3.13.13 drew the samples, matplotlib 3.10.9 drew Figure 1 and Node.js 24.16.0 ran the interface-logic tests.
+
+PubMed's publication type was used as the reference for retracted status because the National Library of Medicine assigns it separately from the plugin.
+
+Flow: for the retracted sample, 411 records were examined, 11 lacked a DOI and 400 were checked; for the comparison sample, 2,400 random identifiers were drawn and 400 eligible records were checked. No checked record was excluded. Publication years of the retracted sample ran from 1984 to 2026 (median 2020).
+
+An AI system (Claude, Anthropic; [OWNER TO CONFIRM: model version]) designed the validation, wrote and ran the sampling and checking scripts, and drew Figure 1, under the author's direction.
 
 ### 3.3 Results
 
@@ -102,7 +108,7 @@ Among the 380 papers shown as retracted, the retraction signal was a structured 
 
 We looked at the titles of the 16 missed records after the analysis. At least six are themselves notices (a retraction, a withdrawal, an expression of concern or an erratum) that PubMed also types as retracted publications. They were kept in the denominator.
 
-The deposited DOI was read exactly in 1,182 of 1,200 strings (98.5%; 95% CI 97.6 to 99.0). In 15 of the 18 failures other text was written directly after the DOI (words, further numbers or the DOI repeated). In two, an ISSN was written directly before it, so no DOI was found. In one, a trailing slash was kept (the string ended "https://doi.org/10.2307/2967480/"); this is a fault in the released plugin, which strips trailing punctuation and page suffixes but not a bare slash, and so would probably send a DOI that Crossref does not know. It was not corrected, because the protocol fixed the code under test before the results were seen. The effect on retraction detection was not measured.
+The deposited DOI was read exactly in 1,182 of 1,200 strings (98.5%; 95% CI 97.6 to 99.0). In 15 of the 18 failures other text was written directly after the DOI (words, further numbers or the DOI repeated). In two, an ISSN was written directly before it, so no DOI was found. In one, a trailing slash was kept (the string ended "https://doi.org/10.2307/2967480/"); this is a fault in the released plugin, which strips trailing punctuation and page suffixes but not a bare slash, and so would probably send a DOI that Crossref does not know. It was not corrected during the evaluation, because the protocol fixed the code under test before the results were seen. It has since been corrected in the repository (commit d7b637f); no release includes the correction, and the corrected code was not evaluated. The effect on retraction detection was not measured.
 
 None of the three 500-DOI runs finished within the budget. The runs took 47.3, 48.4 and 45.8 seconds and reported 27, 27 and 146 references as "Could not be checked".
 
@@ -110,7 +116,6 @@ None of the three 500-DOI runs finished within the budget. The runs took 47.3, 4
 
 The plugin turns information that Crossref already publishes into a short list that an editor can act on. The detection figure therefore describes mainly how much of PubMed's retraction labelling is also recorded by Crossref and Retraction Watch, and only secondarily the software. Retraction Watch data matters to the result: for 88 of the 380 detections it was the only source of a structured retraction notice.
 
-An earlier measurement by the developer, recorded in the repository, reported 374 of 399 (93.7%) and 387 of 395 (98.0%) detections in two samples. Its sample lists and scripts were not available, so it could not be repeated; the first of those samples had also been used to design the title rule. The figures in this article come from new samples whose lists are supplied with it.
 
 ### Limitations
 
@@ -119,11 +124,10 @@ An earlier measurement by the developer, recorded in the repository, reported 37
 - The detection sample consists of PubMed-indexed papers already known to be retracted, with a DOI. Performance for other fields, books, preprints or recent retractions may differ.
 - PubMed is not a complete or independent reference standard: it and Crossref receive information from overlapping sources, and PubMed's typing includes some notices.
 - The "other articles" were not individually verified as unretracted. The result shows no false retraction flags relative to PubMed typing, not that none can occur.
-- A known fault remains in release 1.0.0.0: a trailing slash after a DOI is kept (Section 3.3), which probably yields "DOI not found" for such references. It affected one of 1,200 strings here.
+- A known fault remains in release 1.0.0.0: a trailing slash after a DOI is kept (Section 3.3), which probably yields "DOI not found" for such references. It affected one of 1,200 strings here; a correction is in the repository but not yet released.
 - Detection of expressions of concern and corrections was not measured.
 - The extraction sample was drawn from the Crossref `sample` service, which cannot be seeded; the saved list is the record, and a re-run would draw different strings. The PubMed samples used a fixed seed, but PubMed's "Retracted Publication" frame grows over time, so a later re-run would give different records and statuses.
 - Sample strings contain their DOI by construction, so the extraction figure does not describe references in which the DOI is damaged in other ways.
-- Counts were recomputed from the saved result files for this revision; the live lookups were not repeated, because Crossref and PubMed content has changed since 8 December 2026.
 - The author developed the software and ran the evaluation. It has not been tested by independent users, and no effect on editorial decisions or published content has been measured.
 - Installation from the live Plugin Gallery, Apache or nginx servers and screen readers have not been tested. Only English interface text is included.
 
@@ -147,28 +151,30 @@ An earlier measurement by the developer, recorded in the repository, reported 37
 
 **Ethics approval and consent:** Ethics approval was not sought because the study used only public bibliographic metadata and software tests, with no human participants, patient data or animals. [OWNER TO CONFIRM.]
 
-**Data availability:** The validation rules, sample lists and per-record results are in the supplementary folder `validation`. They derive from public PubMed, Crossref and doi.org services, and statuses can change as notices are added. Checksums of every file are listed in the revision record that accompanies this draft. [OWNER TO CONFIRM: deposit the folder in a public repository and give its DOI here; the draft is not complete without a persistent identifier.]
+**Data availability:** The validation rules, sample lists and per-record results are in Supplementary File 1. They derive from public PubMed, Crossref and doi.org services, and statuses can change as notices are added. [OWNER TO CONFIRM: deposit the folder in a public repository and give its DOI here; the draft is not complete without a persistent identifier.]
 
-**Code availability:** The plugin is at https://github.com/mahmood726-cyber/ojs-reference-check (version 1.0.0.0, commit 599393e, GPL-3.0). The sampling and validation scripts are in the supplementary folder `validation`. [OWNER TO CONFIRM: archive the release and give its DOI.]
+**Code availability:** The plugin is at https://github.com/mahmood726-cyber/ojs-reference-check (version 1.0.0.0, commit 599393e, GPL-3.0). The sampling and validation scripts are in Supplementary File 1. [OWNER TO CONFIRM: archive the release and give its DOI.]
 
-**Use of AI (draft):** The plugin's code, tests and documentation were written with an AI system (Claude, Anthropic) under the author's direction; the project records that the author reviewed and approved them. For this article, Claude also designed and ran the new validation, made Figure 1 and drafted the text. An AI system also carried out an internal pre-submission review and revision; this is not independent peer review. An AI system is not an author. [OWNER TO CONFIRM: that you have checked the data, analysis and text and take responsibility for them.]
+**Use of AI (draft):** An AI system (Claude, Anthropic; [OWNER TO CONFIRM: model version]) wrote the plugin's code, tests and documentation under the author's direction, designed and ran the validation, made Figure 1, drafted the manuscript and performed an internal review of it, which is not independent peer review. The project records that the author reviewed and approved the code. An AI system is not an author. [OWNER TO CONFIRM: that you have checked the data, analysis and text and take responsibility for them.]
 
 ## References
 
-1. Hsiao TK, Schneider J. Continued use of retracted papers: temporal trends in citations and (lack of) awareness of retractions shown in citation contexts in biomedicine. Quantitative Science Studies. 2021;2(4):1144-1169 (online 2021; PubMed lists the issue as 2022). https://doi.org/10.1162/qss_a_00155 PMID: 36186715.
+1. Hsiao TK, Schneider J. Continued use of retracted papers: temporal trends in citations and (lack of) awareness of retractions shown in citation contexts in biomedicine. Quantitative Science Studies. 2021;2(4):1144-1169. https://doi.org/10.1162/qss_a_00155 PMID: 36186715.
 2. Bar-Ilan J, Halevi G. Post retraction citations in context: a case study. Scientometrics. 2017;113(1):547-565. https://doi.org/10.1007/s11192-017-2242-0 PMID: 29056790.
 3. Schneider J, Ye D, Hill AM, Whitehorn AS. Continued post-retraction citation of a fraudulent clinical trial report, 11 years after it was retracted for falsifying data. Scientometrics. 2020;125(3):2877-2913. https://doi.org/10.1007/s11192-020-03631-1
 4. Hendricks G, Tkaczyk D, Lin J, Feeney P. Crossref: the sustainable source of community-owned scholarly metadata. Quantitative Science Studies. 2020;1(1):414-427. https://doi.org/10.1162/qss_a_00022
 5. Crossref, Hendricks G, Center for Scientific Integrity, Lammey R. Crossref acquires Retraction Watch data and opens it for the scientific community. 2023. https://doi.org/10.13003/c23rw1d9
 6. Ortega JL, Delgado-Quirós L. The indexation of retracted literature in seven principal scholarly databases: a coverage comparison of Dimensions, OpenAlex, PubMed, Scilit, Scopus, The Lens and Web of Science. Scientometrics. 2024;129(7):3769-3785. https://doi.org/10.1007/s11192-024-05034-y
-7. Willinsky J. Open Journal Systems: an example of open source software for journal management and publishing. Library Hi Tech. 2005;23(4):504-519. https://doi.org/10.1108/07378830510636300
-8. Bossuyt PM, Reitsma JB, Bruns DE, Gatsonis CA, Glasziou PP, Irwig L, et al. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. BMJ. 2015;351:h5527. https://doi.org/10.1136/bmj.h5527 PMID: 26511519.
+7. Bakker CJ, Reardon EE, Brown SJ, Theis-Mahon N, Schroter S, Bouter L, Zeegers MP. Identification of retracted publications and completeness of retraction notices in public health. J Clin Epidemiol. 2024;173:111427. https://doi.org/10.1016/j.jclinepi.2024.111427 PMID: 38880438.
+8. Willinsky J. Open Journal Systems: an example of open source software for journal management and publishing. Library Hi Tech. 2005;23(4):504-519. https://doi.org/10.1108/07378830510636300
+9. Inera. Edifix retraction detection and notification. 3 April 2023. https://inera.com/?p=3664 (accessed 12 December 2026).
+10. retraction: detect retracted references in documents and bibliographies. R package version 0.1.0. https://cran.r-project.org/package=retraction (accessed 12 December 2026).
+11. Bossuyt PM, Reitsma JB, Bruns DE, Gatsonis CA, Glasziou PP, Irwig L, et al. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. BMJ. 2015;351:h5527. https://doi.org/10.1136/bmj.h5527 PMID: 26511519.
 
-**Reference verification.** All eight DOIs were resolved programmatically on 10 December 2026 (Crossref REST API); title, year, volume and pages matched the entries above (reference 5 is a web post with no volume or pages). PubMed identifiers for references 1, 2 and 8 were confirmed by PubMed's summary service against the DOI. No PubMed identifier was found for references 3 to 7 and none is given.
 
 ## Appendix: STARD 2015 checklist, adapted
 
-**Table 3. Where each STARD 2015 item [8] is addressed. The index test is the plugin status, the reference standard is PubMed's publication type and the participants are publication records. STARD was not written for software articles.**
+**Table 3. Where each STARD 2015 item [11] is addressed. The index test is the plugin status, the reference standard is PubMed's publication type and the participants are publication records. STARD was not written for software articles.**
 
 | Item | Topic | Where, or why not |
 |---|---|---|
