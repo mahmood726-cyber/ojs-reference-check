@@ -104,6 +104,8 @@ Table 2 gives the statuses returned for the two PubMed samples.
 | DOI exists outside Crossref | 1 | 1 |
 | No notice found | 16 (4.0%) | 397 |
 
+Every record, including those with a DOI registered outside Crossref, is kept in the denominator and counted as not detected.
+
 Among the 380 papers shown as retracted, the retraction signal was a structured notice from both the publisher and Retraction Watch in 225, from Retraction Watch only in 88, from the publisher only in 62, and from the title rule alone in 5.
 
 We looked at the titles of the 16 missed records after the analysis. At least six are themselves notices (a retraction, a withdrawal, an expression of concern or an erratum) that PubMed also types as retracted publications. They were kept in the denominator.
@@ -115,7 +117,6 @@ None of the three 500-DOI runs finished within the budget. The runs took 47.3, 4
 ## 4. Discussion
 
 The plugin turns information that Crossref already publishes into a short list that an editor can act on. The detection figure therefore describes mainly how much of PubMed's retraction labelling is also recorded by Crossref and Retraction Watch, and only secondarily the software. Retraction Watch data matters to the result: for 88 of the 380 detections it was the only source of a structured retraction notice.
-
 
 ### Limitations
 
@@ -147,7 +148,7 @@ The plugin turns information that Crossref already publishes into a short list t
 
 **Funding:** [OWNER TO CONFIRM: funding sources and grant numbers, or "This work received no specific funding"].
 
-**Competing interests (draft):** The author developed and maintains the software described here. The author is also an editor of this journal, and the journal may be a user of the plugin; this is a relationship between author and venue that readers should weigh. An editor independent of the author must handle this article, including the choice of reviewers and the decision; the author must have no part in those steps. [OWNER TO CONFIRM: wording, name of the handling editor, any other interests, and whether the journal uses the plugin.]
+**Competing interests (draft):** The author developed and maintains the software described here. The author is also an editor of this journal, and the journal may be a user of the plugin. An editor independent of the author must handle this article, including the choice of reviewers and the decision; the author must have no part in those steps. [OWNER TO CONFIRM: wording, name of the handling editor, any other interests, and whether the journal uses the plugin.]
 
 **Ethics approval and consent:** Ethics approval was not sought because the study used only public bibliographic metadata and software tests, with no human participants, patient data or animals. [OWNER TO CONFIRM.]
 
@@ -186,16 +187,16 @@ The plugin turns information that Crossref already publishes into a short list t
 | 6, 7 | Eligibility and identification | 3.2 |
 | 8, 9 | Setting, dates, sampling | 3.2 and abstract: random samples, 8 December 2026 |
 | 10a, 10b | Index test and reference standard | Section 2; PubMed publication type (3.2) |
-| 11 | Rationale for reference standard | Limitations: not independent or complete |
-| 12, 13 | Cut-offs and blinding | Not applicable: automated categorical result; only the DOI was passed in |
+| 11 | Rationale for reference standard | Section 3.2; weaknesses in Limitations |
+| 12a to 13b | Cut-offs and blinding | Not applicable: automated categorical result; only the DOI was passed in |
 | 14 | Analysis methods | Proportions with Wilson intervals (3.2) |
 | 15, 16 | Indeterminate and missing data | Table 2; 11 records without a DOI passed over |
 | 17 | Variability analyses | None; post hoc inspection of misses labelled as such |
 | 18 | Sample size | 400, no formal calculation |
-| 19 | Flow of participants | Text only; no flow diagram |
-| 20 to 22 | Characteristics and timing | Year matching only; single lookup date |
+| 19 | Flow of participants | Text in Section 3.2 |
+| 20 to 22 | Characteristics and timing | Publication years (3.2); year matching; single lookup date |
 | 23, 24 | Cross tabulation, estimates, precision | Table 2, Section 3.3 |
 | 25 | Adverse events | Not applicable |
 | 26, 27 | Limitations and implications | Section 4 |
-| 28, 29 | Registration and protocol | Not registered; protocol in validation/PROTOCOL.md |
+| 28, 29 | Registration and protocol | Not registered; protocol in Supplementary File 1 |
 | 30 | Funding | See Declarations |
