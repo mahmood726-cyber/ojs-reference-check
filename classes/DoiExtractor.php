@@ -141,6 +141,7 @@ class DoiExtractor
                 return $length + $slash;
             }
         }
-        return 0;
+        // A bare slash at the end, as in "https://doi.org/10.2307/2967480/"
+        return $slash;
     }
 }
