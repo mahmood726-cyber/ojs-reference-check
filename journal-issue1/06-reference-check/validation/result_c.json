@@ -1,0 +1,145 @@
+{
+    "n": 1200,
+    "misses": [
+        {
+            "citing_doi": "10.31637/epsir-2024-1313",
+            "deposited_doi": "10.1016/S0959-4752(02)00025-7",
+            "reference": "Dochy, F., Segers, M., Van den Bossche, P. y Gijbels, D. (2003). Effects of problem-based learning: A meta-analysis. Learning and instruction, 13(5), 533-568. https://doi.org/10.1016/S0959-4752(02)00025-7Get rights and content",
+            "extracted": [
+                "10.1016/S0959-4752(02)00025-7Get"
+            ]
+        },
+        {
+            "citing_doi": "10.1007/s00402-024-05411-5",
+            "deposited_doi": "10.1055/s-0037-1600092",
+            "reference": "Moskal JT, Capps SG (2018) Intra-articular tranexamic acid in primary total knee arthroplasty: meta-analysis. J Knee Surg 31(1):56–67. https://doi.org/10.1055/s-0037-1600092Epub 2017 Apr 10. PMID: 28395370",
+            "extracted": [
+                "10.1055/s-0037-1600092Epub"
+            ]
+        },
+        {
+            "citing_doi": "10.2478/prolas-2023-0006",
+            "deposited_doi": "10.1016/j.cbi.2014.06.027",
+            "reference": "Buraka, E., Chen, C. Y., Gavare, M., Grube, M., Makarenkova, G., Nikolajeva V., Bisenieks, I., Brūvere, I., Bisenieks, E., Duburs, G., Sjakste, N. (2014). DNA-binding studies of AV-153, an antimutagenic and DNA repair-stimulating derivative of 1,4-dihydropiridine. Chem. Biol. Interact., 220, 200–207.10.1016/j.cbi.2014.06.02725016077",
+            "extracted": [
+                "10.1016/j.cbi.2014.06.02725016077"
+            ]
+        },
+        {
+            "citing_doi": "10.2478/prolas-2023-0006",
+            "deposited_doi": "10.2478/aiht-2021-72-3422",
+            "reference": "Dišlere, K., Rostoka, E., Bisenieks, E., Duburs, G., Paramonova, N., Sjakste, N. (2021). 1,4-dihydropyridine derivatives increase mRNA expression of Psma3, Psmb5, and Psmc6 in rats. Arh. Hig. Rada Toksikol., 72 (3), 148–156.10.2478/aiht-2021-72-3422826520234187104",
+            "extracted": [
+                "10.2478/aiht-2021-72-3422826520234187104"
+            ]
+        },
+        {
+            "citing_doi": "10.2478/prolas-2023-0006",
+            "deposited_doi": "10.1016/j.redox.2017.11.024",
+            "reference": "El-Amine, R., Germini, D., Zakharova, V. V., Tsfasman, T., Sheval, E. V., Louzada, R. A. N., Dupuy, C., Bilhou-Nabera, C., Hamade, A., Najjar, F., Oksenhendler, E., Lipinski, M., Chernyak, B. V., Vassetzky, Y. S. (2018). HIV-1 Tat protein induces DNA damage in human peripheral blood B-lymphocytes via mitochondrial ROS production. Redox Biol., 15, 97–108.10.1016/j.redox.2017.11.024572528029220699",
+            "extracted": [
+                "10.1016/j.redox.2017.11.024572528029220699"
+            ]
+        },
+        {
+            "citing_doi": "10.2478/prolas-2023-0006",
+            "deposited_doi": "10.1016/j.mrgentox.2019.06.007",
+            "reference": "Leonova, E., Ošiņa, K., Duburs, G., Bisenieks, E., Germini, D., Vassetzky, Y., Sjakste, N. (2019). Metal ions modify DNA-protecting and mutagen-scavenging capacities of the AV-153 1,4-dihydropyridine. Mutat. Res., 845, 403077.10.1016/j.mrgentox.2019.06.00731561891",
+            "extracted": [
+                "10.1016/j.mrgentox.2019.06.00731561891"
+            ]
+        },
+        {
+            "citing_doi": "10.1520/stp33011s",
+            "deposited_doi": "10.1016/0022-5096(68)90014-8",
+            "reference": "Hutchinson, J. W., Journal of the Mechanics and Physics of Solids 0022-509610.1016/0022-5096(68)90014-8, Vol. 16, 1968, pp. 13-31.",
+            "extracted": []
+        },
+        {
+            "citing_doi": "10.1520/stp33011s",
+            "deposited_doi": "10.1016/0022-5096(68)90013-6",
+            "reference": "Rice, J. R. and Rosengren, G. F., Journal of the Mechanics and Physics of Solids 0022-509610.1016/0022-5096(68)90013-6, Vol. 16, 1968, pp. 1-12.",
+            "extracted": []
+        },
+        {
+            "citing_doi": "10.2478/foecol-2019-0018",
+            "deposited_doi": "10.3390/su11123393",
+            "reference": "Buta, M., Blaga, G., Paulette, L., Păcurar, I., Roșca S., Borsai, O., Grecu, F., Sînziana, P., Negrușier, C., 2019. Soil reclamation of abandoned mine lands by revegetation in northwestern part of Transylvania: a 40-year retrospective study. Sustainability, 11 (12): 3393. https://doi.org/10.3390/su1112339310.3390/su11123393",
+            "extracted": [
+                "10.3390/su1112339310.3390/su11123393"
+            ]
+        },
+        {
+            "citing_doi": "10.2478/foecol-2019-0018",
+            "deposited_doi": "10.1007/s002540100321",
+            "reference": "Ghose, M. K., 2001. Management of topsoil for geo-environmental reclamation of coal mining areas. Environmental Geology, 40: (11): 1405–1410. https://doi.org/10.1007/s00254010032110.1007/s002540100321",
+            "extracted": [
+                "10.1007/s00254010032110.1007/s002540100321"
+            ]
+        },
+        {
+            "citing_doi": "10.2478/foecol-2019-0018",
+            "deposited_doi": "10.1046/j.1466-822X.2003.00035.x",
+            "reference": "Godefroid, S., Koedam, N., 2003. How important are large vs. small forest remnants for the conservation of the woodland flora in an urban context? Global Ecology and Biogeography, 12: 287–298. https://doi.org/10.1046/j.1466-822X.2003.00035.x10.1046/j.1466-822X.2003.00035.x",
+            "extracted": [
+                "10.1046/j.1466-822X.2003.00035.x10.1046/j.1466-822X.2003.00035.x"
+            ]
+        },
+        {
+            "citing_doi": "10.2478/foecol-2019-0018",
+            "deposited_doi": "10.15547/ast.2017.02.027",
+            "reference": "Kirilov, I., Banov, M., 2017. Ecological characteristics of reclaimed areas in Pernik mines region, Bulgaria. Agricultural Science and Technology. 9 (2): 151–159. https://doi.org/10.15547/ast.2017.02.02710.15547/ast.2017.02.027",
+            "extracted": [
+                "10.15547/ast.2017.02.02710.15547/ast.2017.02.027"
+            ]
+        },
+        {
+            "citing_doi": "10.2307/3039328",
+            "deposited_doi": "10.2307/750997",
+            "reference": "10.2307/750997223",
+            "extracted": [
+                "10.2307/750997223"
+            ]
+        },
+        {
+            "citing_doi": "10.2307/3039328",
+            "deposited_doi": "10.2307/2863320",
+            "reference": "10.2307/286332041",
+            "extracted": [
+                "10.2307/286332041"
+            ]
+        },
+        {
+            "citing_doi": "10.2307/3039328",
+            "deposited_doi": "10.2307/2863421",
+            "reference": "10.2307/2863421695",
+            "extracted": [
+                "10.2307/2863421695"
+            ]
+        },
+        {
+            "citing_doi": "10.2307/3039328",
+            "deposited_doi": "10.2307/2862323",
+            "reference": "10.2307/2862323673",
+            "extracted": [
+                "10.2307/2862323673"
+            ]
+        },
+        {
+            "citing_doi": "10.2307/3039328",
+            "deposited_doi": "10.2307/751447",
+            "reference": "10.2307/751447194",
+            "extracted": [
+                "10.2307/751447194"
+            ]
+        },
+        {
+            "citing_doi": "10.23939/semi2024.02.114",
+            "deposited_doi": "10.2307/2967480",
+            "reference": "5. Lerner, A. P. (1934). The concept of monopoly and the measurement of monopoly power. The Review of Economic Studies, 1(3), 157-175. DOI https://doi.org/10.2307/2967480/ (in English).",
+            "extracted": [
+                "10.2307/2967480/"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "runs": [
+        {
+            "run": 1,
+            "references": 500,
+            "seconds": 47.3,
+            "summary": {
+                "retracted": 96,
+                "corrected": 1,
+                "notice": 1,
+                "check_failed": 27,
+                "no_notice": 375
+            }
+        },
+        {
+            "run": 2,
+            "references": 500,
+            "seconds": 48.4,
+            "summary": {
+                "retracted": 96,
+                "corrected": 1,
+                "notice": 1,
+                "check_failed": 27,
+                "no_notice": 375
+            }
+        },
+        {
+            "run": 3,
+            "references": 500,
+            "seconds": 45.8,
+            "summary": {
+                "retracted": 71,
+                "corrected": 1,
+                "notice": 1,
+                "check_failed": 146,
+                "no_notice": 281
+            }
+        }
+    ],
+    "httpStatusCounts": {
+        "200": 55
+    },
+    "requests": 55,
+    "php": "8.3.37"
+}
