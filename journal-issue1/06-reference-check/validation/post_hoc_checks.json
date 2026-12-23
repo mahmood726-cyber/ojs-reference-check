@@ -1,0 +1,43 @@
+{
+ "run_utc": "2026-12-23T10:01:46+00:00",
+ "web": [
+  {
+   "item": "ref 9",
+   "url": "https://inera.com/?p=3664",
+   "http_status": 200,
+   "accessed": "2026-12-23",
+   "bytes": 95949
+  },
+  {
+   "item": "ref 10",
+   "url": "https://cran.r-project.org/package=retraction",
+   "http_status": 200,
+   "accessed": "2026-12-23",
+   "bytes": 10145
+  },
+  {
+   "item": "GetFTR plugin-gallery",
+   "url": "https://github.com/pkp/plugin-gallery/blob/main/plugins.xml",
+   "http_status": 200,
+   "accessed": "2026-12-23",
+   "bytes": 167203
+  }
+ ],
+ "ref3_pubmed": {
+  "by_doi": [],
+  "by_title": []
+ },
+ "doi_share": {
+  "works": 1000,
+  "references": 37011,
+  "with_deposited_doi": 27147,
+  "with_unstructured_text": 12130,
+  "share_pct": 73.3
+ },
+ "openalex_comparison": {
+  "records": 400,
+  "found": 400,
+  "is_retracted_true": 0,
+  "retracted_dois": []
+ }
+}

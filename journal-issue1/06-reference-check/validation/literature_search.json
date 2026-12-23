@@ -1,0 +1,463 @@
+{
+ "searched_utc": "2026-12-22T20:11:03+00:00",
+ "database": "PubMed (NCBI E-utilities), no date or language limits",
+ "queries": {
+  "Q1": {
+   "query": "(retracted OR retraction) AND (\"reference list\" OR citations OR bibliography OR references) AND (automated OR tool OR software OR plugin OR screening) AND (manuscript OR submission OR bibliography)",
+   "n": 83,
+   "records": [
+    {
+     "pmid": "43043427",
+     "year": "2026",
+     "title": "Subconjunctival Injection of Hyaluronic Acid Versus Triamcinolone Acetonide in Thyroid Eye Disease-related Upper Eyelid Retraction: A Pilot Study."
+    },
+    {
+     "pmid": "42986446",
+     "year": "2026",
+     "title": "Retracted literature in pharmaceutical sciences: a bibliometric analysis of global trends, characteristics, and correlates."
+    },
+    {
+     "pmid": "42881724",
+     "year": "2026",
+     "title": "A Focused Narrative Review of Selected Evidence on Gymnastics Training Optimization, Technology, Athlete Health, and Injury Prevention."
+    },
+    {
+     "pmid": "42879494",
+     "year": "2026",
+     "title": "Suspected distortion of citations in high-impact cancer journals."
+    },
+    {
+     "pmid": "42853450",
+     "year": "2026",
+     "title": "Pharmacological targeting of xCT/system Xc- to modulate temozolomide sensitivity in glioma and glioblastoma preclinical models: a focused systematic review."
+    },
+    {
+     "pmid": "42381524",
+     "year": "2026",
+     "title": "Retracted Publications Related to Statistics: A Scopus-Based Bibliometric Analysis."
+    },
+    {
+     "pmid": "42377556",
+     "year": "2026",
+     "title": "Artificial intelligence in rheumatology: a cross-sectional Scopus-based analysis."
+    },
+    {
+     "pmid": "42333393",
+     "year": "2026",
+     "title": "Publication and Retraction Activity in the Field of Extracorporeal Membrane Oxygenation: Origins, Concerns, and Perspectives."
+    },
+    {
+     "pmid": "42207206",
+     "year": "2026",
+     "title": "Handgrip strength as a valuable multidimensional clinical parameter: a cross-sectional Scopus-based analysis."
+    },
+    {
+     "pmid": "41807024",
+     "year": "2026",
+     "title": "Altmetric Activity and Scientific Integrity: A Retraction Analysis of PubMed-Indexed Social Media-Related Publications."
+    },
+    {
+     "pmid": "41650829",
+     "year": "2026",
+     "title": "Characteristics, Citation Analysis, and Altmetrics Impact of Retracted Papers in Dentistry (2001-2024)."
+    },
+    {
+     "pmid": "41641004",
+     "year": "2025",
+     "title": "Artificial intelligence in the retraction spotlight: trends, causes and consequences of withdrawn AI literature through a systematic bibliometric review."
+    },
+    {
+     "pmid": "41454162",
+     "year": "2026",
+     "title": "Retractions of Health Economic Evaluations: A Systematic Review."
+    },
+    {
+     "pmid": "41420705",
+     "year": "2026",
+     "title": "Retractions of publications in radiomics: An underestimated problem?"
+    },
+    {
+     "pmid": "41258167",
+     "year": "2025",
+     "title": "Robotic-assisted treatment of flank hernias with progressive intracorporeal fascial traction (PIFT): A novel technique for secure fascial adaptation."
+    },
+    {
+     "pmid": "41206416",
+     "year": "2025",
+     "title": "Comprehensive bibliometric analysis of characteristics, patterns, and causes of retractions in pediatric literature."
+    },
+    {
+     "pmid": "41026350",
+     "year": "2025",
+     "title": "Incisor position objective for favorable profile in orthodontic camouflage treatment of skeletal class II cases."
+    },
+    {
+     "pmid": "41023611",
+     "year": "2025",
+     "title": "Penile gangrene induced by colovesical fistula: a case report."
+    },
+    {
+     "pmid": "40883641",
+     "year": "2026",
+     "title": "Robot-assisted resection of retrocaval paraganglioma: technical considerations and approach."
+    },
+    {
+     "pmid": "40698048",
+     "year": "2025",
+     "title": "Moderators and mediators of the relationship between parental depression and children's emotion dysregulation: a systematic review."
+    },
+    {
+     "pmid": "40081387",
+     "year": "2025",
+     "title": "Bibliometrics of gastric cancer prediction models."
+    },
+    {
+     "pmid": "39788692",
+     "year": "2025",
+     "title": "Peer reviewers' conflicts of interest in biomedical research: scoping review."
+    },
+    {
+     "pmid": "39636958",
+     "year": "2024",
+     "title": "Trends in Retraction of Orthopaedic Research Articles."
+    },
+    {
+     "pmid": "39581103",
+     "year": "2025",
+     "title": "Hellenia speciosa: A comprehensive review of traditional applications, phytonutrients, health benefits and safety."
+    },
+    {
+     "pmid": "39493181",
+     "year": "2024",
+     "title": "Compact Arterial Monitoring Device Use in Resuscitative Endovascular Balloon Occlusion of the Aorta (REBOA): A Simple Validation Study in Swine."
+    },
+    {
+     "pmid": "39402274",
+     "year": "2025",
+     "title": "A systematic review of ENT retractions."
+    },
+    {
+     "pmid": "39210153",
+     "year": "2024",
+     "title": "Effects of exosomes and inflammatory response on tumor: a bibliometrics study and visualization analysis via CiteSpace and VOSviewer."
+    },
+    {
+     "pmid": "38980315",
+     "year": "2024",
+     "title": "An analysis of retracted studies in cardiology in the last two decades."
+    },
+    {
+     "pmid": "38649024",
+     "year": "2024",
+     "title": "Prevalence, Characteristics, and Trends in Retracted Spine Literature: 2000-2023."
+    },
+    {
+     "pmid": "38512253",
+     "year": "2024",
+     "title": "Citations of microRNA Biomarker Articles That Were Retracted: A Systematic Review."
+    },
+    {
+     "pmid": "37910828",
+     "year": "2024",
+     "title": "Bibliometric Analysis of Dental Implantology Journals From 1991 to 2023."
+    },
+    {
+     "pmid": "37725162",
+     "year": "2023",
+     "title": "Publication retraction in spine surgery: a systematic review."
+    },
+    {
+     "pmid": "37588117",
+     "year": "2023",
+     "title": "Surveillance of clinical research integrity in medically assisted reproduction: a systematic review of retracted publications."
+    },
+    {
+     "pmid": "37554529",
+     "year": "2023",
+     "title": "Novoglan device for treatment of adult phimosis: Novoglan-01 open-label clinical trial on safety, efficacy and tolerability."
+    },
+    {
+     "pmid": "37101974",
+     "year": "2023",
+     "title": "Retracted Covid-19 articles: significantly more cited than other articles within their journal of origin."
+    },
+    {
+     "pmid": "36602883",
+     "year": "2023",
+     "title": "Evaluation of the R-One robotic system for percutaneous coronary intervention: the R-EVOLUTION study."
+    },
+    {
+     "pmid": "36539804",
+     "year": "2022",
+     "title": "Thirty-five years (1986-2021) of HIV/AIDS in Nigeria: bibliometric and scoping analysis."
+    },
+    {
+     "pmid": "36413195",
+     "year": "2023",
+     "title": "Wildervanck syndrome: clinical case report."
+    },
+    {
+     "pmid": "36262996",
+     "year": "2022",
+     "title": "Role of Medical IoT-Based Bone Age Determination in the Diagnosis and Clinical Treatment of Dwarfism Disease Monitoring."
+    },
+    {
+     "pmid": "36262992",
+     "year": "2022",
+     "title": "Changes of Short-Term Heart Rate Variability and Vertebral Artery Magnetic Resonance Angiography in Patients with Cervical Vertigo."
+    },
+    {
+     "pmid": "35921888",
+     "year": "2022",
+     "title": "Investigation on the evolution of hydrothermal biochar."
+    },
+    {
+     "pmid": "35663343",
+     "year": "2022",
+     "title": "Study of CT-Guided Localization in Pulmonary Nodule Resection."
+    },
+    {
+     "pmid": "35524149",
+     "year": "2022",
+     "title": "Threats to scholarly research integrity arising from paper mills: a rapid scoping review."
+    },
+    {
+     "pmid": "35437466",
+     "year": "2022",
+     "title": "Ten Hotspot MicroRNAs and Their Potential Targets of Chondrocytes Were Revealed in Osteoarthritis Based on Bibliometric Analysis."
+    },
+    {
+     "pmid": "35419077",
+     "year": "2022",
+     "title": "Application of PET/CT in Preoperative Evaluation and Diagnosis of Gastric Cancer."
+    },
+    {
+     "pmid": "35186117",
+     "year": "2022",
+     "title": "Research on Diagnosis Architecture of Cardiovascular Diseases Based on Multimedical Images."
+    },
+    {
+     "pmid": "35154305",
+     "year": "2022",
+     "title": "Visualization and Analysis of Mapping Knowledge Domain of Heterogeneous Traffic Flow."
+    },
+    {
+     "pmid": "35047144",
+     "year": "2022",
+     "title": "Mechanism of Depression through Brain Function Imaging of Depression Patients and Normal People."
+    },
+    {
+     "pmid": "34840595",
+     "year": "2021",
+     "title": "Meta-Analysis of Contrast Enhanced Ultrasound in Judging Benign and Malignant Thyroid Tumors."
+    },
+    {
+     "pmid": "34717767",
+     "year": "2021",
+     "title": "Analysis of risk factors related to the re-fracture of adjacent vertebral body after PKP."
+    },
+    {
+     "pmid": "34600831",
+     "year": "2022",
+     "title": "A Systematic Review of Retractions in the Field of Cardiothoracic and Vascular Anesthesia."
+    },
+    {
+     "pmid": "34467422",
+     "year": "2022",
+     "title": "Defining the Inframammary Fold by Liposuction: An Essential Tool in Aesthetic Shaping of the Reconstructed Breast. Technique and Long-term Results in a Series of Patients."
+    },
+    {
+     "pmid": "34463457",
+     "year": "2021",
+     "title": "[Brain retraction injury]."
+    },
+    {
+     "pmid": "33953794",
+     "year": "2021",
+     "title": "TAP Test Image Dynamic Tracking Study after Thyroid Cancer Surgery and after Radiotherapy and Chemotherapy."
+    },
+    {
+     "pmid": "33607321",
+     "year": "2021",
+     "title": "Quality criteria for randomized controlled studies: obstetrical journal guidelines."
+    },
+    {
+     "pmid": "33221906",
+     "year": "2021",
+     "title": "EVLncRNAs 2.0: an updated database of manually curated functional long non-coding RNAs validated by low-throughput experiments."
+    },
+    {
+     "pmid": "31816007",
+     "year": "2020",
+     "title": "Risk of Nephrogenic Systemic Fibrosis in Patients With Stage 4 or 5 Chronic Kidney Disease Receiving a Group II Gadolinium-Based Contrast Agent: A Systematic Review and Meta-analysis."
+    },
+    {
+     "pmid": "31772456",
+     "year": "2018",
+     "title": "Evaluation of Treatment Outcomes of En masse Retraction with Temporary Skeletal Anchorage Devices in Comparison with Two-step Retraction with Conventional Anchorage in Patients with Dentoalveolar Protrusion: A Systematic Review and Meta-analysis."
+    },
+    {
+     "pmid": "31730183",
+     "year": "2019",
+     "title": "Assessment of Citations of the Retracted Article by Wakefield et al With Fraudulent Claims of an Association Between Vaccination and Autism."
+    },
+    {
+     "pmid": "31666272",
+     "year": "2019",
+     "title": "An investigation into the impact and implications of published papers from retracted research: systematic search of affected literature."
+    },
+    {
+     "pmid": "31365274",
+     "year": "2019",
+     "title": "Obtaining Knowledge in Pathology Reports Through a Natural Language Processing Approach With Classification, Named-Entity Recognition, and Relation-Extraction Heuristics."
+    },
+    {
+     "pmid": "31194762",
+     "year": "2019",
+     "title": "Post retraction citations among manuscripts reporting a radiology-imaging diagnostic method."
+    },
+    {
+     "pmid": "31058623",
+     "year": "2019",
+     "title": "En-masse Retraction of Upper Anterior Teeth in Adult Patients with Maxillary or Bimaxillary Dentoalveolar Protrusion: A Systematic Review and Meta-analysis."
+    },
+    {
+     "pmid": "30930710",
+     "year": "2019",
+     "title": "Can the similarity index predict the causes of retractions in high-impact anesthesia journals? A bibliometric analysis."
+    },
+    {
+     "pmid": "30748082",
+     "year": "2019",
+     "title": "The landscape of urological retractions: the prevalence of reported research misconduct."
+    },
+    {
+     "pmid": "30205129",
+     "year": "2018",
+     "title": "An analysis of retractions of dental publications."
+    },
+    {
+     "pmid": "29996366",
+     "year": "2018",
+     "title": "[Analyzing the social impact of orthodontic articles published by Chinese authors in international journals during the past five years]."
+    },
+    {
+     "pmid": "29964101",
+     "year": "2018",
+     "title": "Surveying Retracted Studies and Notices Within the Field of Radiation Oncology."
+    },
+    {
+     "pmid": "29425913",
+     "year": "2018",
+     "title": "Retraction of publications in nursing and midwifery research: A systematic review."
+    },
+    {
+     "pmid": "29121063",
+     "year": "2017",
+     "title": "Malignancy risk estimation of pulmonary nodules in screening CTs: Comparison between a computer model and human observers."
+    },
+    {
+     "pmid": "28412480",
+     "year": "2017",
+     "title": "Retraction of Neurosurgical Publications: A Systematic Review."
+    },
+    {
+     "pmid": "28049227",
+     "year": "2017",
+     "title": "Plagiarism Continues to Affect Scholarly Journals."
+    },
+    {
+     "pmid": "26225041",
+     "year": "2015",
+     "title": "Rising from Plagiarising."
+    },
+    {
+     "pmid": "26065681",
+     "year": "2016",
+     "title": "Incidence of Data Duplications in a Randomly Selected Pool of Life Science Publications."
+    },
+    {
+     "pmid": "23805088",
+     "year": "2013",
+     "title": "Deep impact: unintended consequences of journal rank."
+    },
+    {
+     "pmid": "22977226",
+     "year": "2012",
+     "title": "Moving from impact to influence: measurement and the changing role of medical journals."
+    },
+    {
+     "pmid": "22879807",
+     "year": "2012",
+     "title": "The persistence of error: a study of retracted articles on the Internet and in personal libraries."
+    },
+    {
+     "pmid": "21149789",
+     "year": "2010",
+     "title": "The 101 most frequently cited articles in ophthalmology journals from 1850 to 1949."
+    },
+    {
+     "pmid": "20136577",
+     "year": "2010",
+     "title": "How long does it take for the scientific literature to purge itself of fraudulent material?: the Breuning case revisited."
+    },
+    {
+     "pmid": "19265004",
+     "year": "2009",
+     "title": "Scientific integrity. Responding to possible plagiarism."
+    },
+    {
+     "pmid": "15998609",
+     "year": "2005",
+     "title": "A case study of a retracted systematic review on interactive health communication applications: impact on media, scientists, and patients."
+    },
+    {
+     "pmid": "10939697",
+     "year": "2000",
+     "title": "Retracted: Changes in the impact factor of anesthesia/critical care journals within the past 10 years."
+    },
+    {
+     "pmid": "988443",
+     "year": "1976",
+     "title": "[False basalnomas and false cutaneous metastasis of visceral cancer. Apropos of 7 observations of eccrine carcinoma]."
+    }
+   ]
+  },
+  "Q2": {
+   "query": "\"Open Journal Systems\" AND (retraction OR retracted)",
+   "n": 0,
+   "records": []
+  },
+  "Q3": {
+   "query": "(retracted OR retraction) AND (reference checking OR \"reference lists\") AND (editorial OR editors OR journal) AND (Crossref OR \"Retraction Watch\")",
+   "n": 5,
+   "records": [
+    {
+     "pmid": "41384511",
+     "year": "2025",
+     "title": "Beck Anxiety Inventory (BAI) for detecting anxiety disorders in adults."
+    },
+    {
+     "pmid": "39216463",
+     "year": "2024",
+     "title": "Are you aware of your citations? A cross-sectional survey on improper citations of retracted articles in assisted reproduction."
+    },
+    {
+     "pmid": "36006807",
+     "year": "2022",
+     "title": "Memantine for autism spectrum disorder."
+    },
+    {
+     "pmid": "35377461",
+     "year": "2022",
+     "title": "Repeat doses of prenatal corticosteroids for women at risk of preterm birth for improving neonatal health outcomes."
+    },
+    {
+     "pmid": "33064200",
+     "year": "2021",
+     "title": "An analysis of retractions in neurosurgery and allied clinical and basic science specialties."
+    }
+   ]
+  }
+ }
+}

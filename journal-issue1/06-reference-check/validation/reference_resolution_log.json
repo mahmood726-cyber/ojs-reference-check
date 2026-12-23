@@ -1,0 +1,166 @@
+{
+ "run_utc": "2026-12-23T10:07:16+00:00",
+ "refs": [
+  {
+   "n": 1,
+   "doi": "10.1162/qss_a_00155",
+   "crossref_status": 200,
+   "registered_title": "Continued use of retracted papers: Temporal trends in citations and (lack of) awareness of retractions shown in citation contexts in biomedicine",
+   "registered_year": 2021,
+   "doi_resolved": true,
+   "pmid": "36186715",
+   "pubmed_status": 200,
+   "pubmed_title": "Continued use of retracted papers: Temporal trends in citations and (lack of) awareness of retractions shown in citation contexts in biomedicine.",
+   "pubmed_pubdate": "2022 Feb",
+   "pubmed_doi": "10.1162/qss_a_00155",
+   "manuscript_text": "Hsiao TK, Schneider J. Continued use of retracted papers: temporal trends in citations and (lack of) awareness"
+  },
+  {
+   "n": 2,
+   "doi": "10.1007/s11192-017-2242-0",
+   "crossref_status": 200,
+   "registered_title": "Post retraction citations in context: a case study",
+   "registered_year": 2017,
+   "doi_resolved": true,
+   "pmid": "29056790",
+   "pubmed_status": 200,
+   "pubmed_title": "Post retraction citations in context: a case study.",
+   "pubmed_pubdate": "2017",
+   "pubmed_doi": "10.1007/s11192-017-2242-0",
+   "manuscript_text": "Bar-Ilan J, Halevi G. Post retraction citations in context: a case study. Scientometrics. 2017;113(1):547-565."
+  },
+  {
+   "n": 3,
+   "doi": "10.1007/s11192-020-03631-1",
+   "crossref_status": 200,
+   "registered_title": "Continued post-retraction citation of a fraudulent clinical trial report, 11 years after it was retracted for falsifying data",
+   "registered_year": 2020,
+   "doi_resolved": true,
+   "manuscript_text": "Schneider J, Ye D, Hill AM, Whitehorn AS. Continued post-retraction citation of a fraudulent clinical trial re"
+  },
+  {
+   "n": 4,
+   "doi": "10.1162/qss_a_00022",
+   "crossref_status": 200,
+   "registered_title": "Crossref: The sustainable source of community-owned scholarly metadata",
+   "registered_year": 2020,
+   "doi_resolved": true,
+   "manuscript_text": "Hendricks G, Tkaczyk D, Lin J, Feeney P. Crossref: the sustainable source of community-owned scholarly metadat"
+  },
+  {
+   "n": 5,
+   "doi": "10.13003/c23rw1d9",
+   "crossref_status": 200,
+   "registered_title": "Crossref acquires Retraction Watch data and opens it for the scientific community",
+   "registered_year": 2023,
+   "doi_resolved": true,
+   "manuscript_text": "Crossref, Hendricks G, Center for Scientific Integrity, Lammey R. Crossref acquires Retraction Watch data and "
+  },
+  {
+   "n": 6,
+   "doi": "10.1007/s11192-024-05034-y",
+   "crossref_status": 200,
+   "registered_title": "The indexation of retracted literature in seven principal scholarly databases: a coverage comparison of dimensions, OpenAlex, PubMed, Scilit, Scopus, The Lens and Web of Science",
+   "registered_year": 2024,
+   "doi_resolved": true,
+   "manuscript_text": "Ortega JL, Delgado-Quirós L. The indexation of retracted literature in seven principal scholarly databases: a "
+  },
+  {
+   "n": 7,
+   "doi": "10.1016/j.jclinepi.2024.111427",
+   "crossref_status": 200,
+   "registered_title": "Identification of retracted publications and completeness of retraction notices in public health",
+   "registered_year": 2024,
+   "doi_resolved": true,
+   "pmid": "38880438",
+   "pubmed_status": 200,
+   "pubmed_title": "Identification of retracted publications and completeness of retraction notices in public health.",
+   "pubmed_pubdate": "2024 Sep",
+   "pubmed_doi": "10.1016/j.jclinepi.2024.111427",
+   "manuscript_text": "Bakker CJ, Reardon EE, Brown SJ, Theis-Mahon N, Schroter S, Bouter L, Zeegers MP. Identification of retracted "
+  },
+  {
+   "n": 8,
+   "doi": "10.1108/07378830510636300",
+   "crossref_status": 200,
+   "registered_title": "Open Journal Systems",
+   "registered_year": 2005,
+   "doi_resolved": true,
+   "manuscript_text": "Willinsky J. Open Journal Systems: an example of open source software for journal management and publishing. L"
+  },
+  {
+   "n": 9,
+   "url": "https://inera.com/?p=3664",
+   "url_http_status": 200,
+   "manuscript_text": "Inera. Edifix retraction detection and notification. 3 April 2023. https://inera.com/?p=3664 (accessed 12 Dece"
+  },
+  {
+   "n": 10,
+   "url": "https://cran.r-project.org/package=retraction",
+   "url_http_status": 200,
+   "manuscript_text": "retraction: detect retracted references in documents and bibliographies. R package version 0.1.0. https://cran"
+  },
+  {
+   "n": 11,
+   "doi": "10.1136/bmj.h5527",
+   "crossref_status": 200,
+   "registered_title": "STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies",
+   "registered_year": 2015,
+   "doi_resolved": true,
+   "pmid": "26511519",
+   "pubmed_status": 200,
+   "pubmed_title": "STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies.",
+   "pubmed_pubdate": "2015 Oct 28",
+   "pubmed_doi": "10.1136/bmj.h5527",
+   "manuscript_text": "Bossuyt PM, Reitsma JB, Bruns DE, Gatsonis CA, Glasziou PP, Irwig L, et al. STARD 2015: an updated list of ess"
+  },
+  {
+   "n": 12,
+   "doi": "10.1136/bmjopen-2019-031909",
+   "crossref_status": 200,
+   "registered_title": "An investigation into the impact and implications of published papers from retracted research: systematic search of affected literature",
+   "registered_year": 2019,
+   "doi_resolved": true,
+   "pmid": "31666272",
+   "pubmed_status": 200,
+   "pubmed_title": "An investigation into the impact and implications of published papers from retracted research: systematic search of affected literature.",
+   "pubmed_pubdate": "2019 Oct 30",
+   "pubmed_doi": "10.1136/bmjopen-2019-031909",
+   "manuscript_text": "Avenell A, Stewart F, Grey A, Gamble G, Bolland M. An investigation into the impact and implications of publis"
+  },
+  {
+   "n": 13,
+   "doi": "10.1371/journal.pone.0217918",
+   "crossref_status": 200,
+   "registered_title": "Post retraction citations among manuscripts reporting a radiology-imaging diagnostic method",
+   "registered_year": 2019,
+   "doi_resolved": true,
+   "pmid": "31194762",
+   "pubmed_status": 200,
+   "pubmed_title": "Post retraction citations among manuscripts reporting a radiology-imaging diagnostic method.",
+   "pubmed_pubdate": "2019",
+   "pubmed_doi": "10.1371/journal.pone.0217918",
+   "manuscript_text": "Bolboaca SD, Buhai DV, Aluas M, Bulboaca AE. Post retraction citations among manuscripts reporting a radiology"
+  },
+  {
+   "n": 14,
+   "doi": "10.1001/jamanetworkopen.2024.3173",
+   "crossref_status": 200,
+   "registered_title": "Citations of microRNA Biomarker Articles That Were Retracted",
+   "registered_year": 2024,
+   "doi_resolved": true,
+   "pmid": "38512253",
+   "pubmed_status": 200,
+   "pubmed_title": "Citations of microRNA Biomarker Articles That Were Retracted: A Systematic Review.",
+   "pubmed_pubdate": "2024 Mar 4",
+   "pubmed_doi": "10.1001/jamanetworkopen.2024.3173",
+   "manuscript_text": "Zhu H, Jia Y, Leung SW. Citations of microRNA Biomarker Articles That Were Retracted: A Systematic Review. JAM"
+  },
+  {
+   "n": 15,
+   "url": "https://github.com/pkp/plugin-gallery/blob/main/plugins.xml",
+   "url_http_status": 200,
+   "manuscript_text": "Public Knowledge Project. PKP Plugin Gallery, plugins.xml (GetFTR entry). https://github.com/pkp/plugin-galler"
+  }
+ ]
+}
